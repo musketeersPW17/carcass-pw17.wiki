@@ -90,7 +90,7 @@ interaction with user.
 · dynamic memory allocation
 
 · must work under windows or linux control without any additional libraries (if you
-really need any then contact me)****
+really need any then contact me)
 
 Don't try to include everything what is mentioned above at once. Remember - it's better to
 have simple solution that will work, then the most sophisticated algorithm but not working.
